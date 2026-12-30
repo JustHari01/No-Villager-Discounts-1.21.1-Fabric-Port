@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "no_villager_cure_discount",
+  "version": "${version}",
+  "name": "No Villager Discounts (UNOFFICIAL)",
+  "description": "Configure villager cure and Hero of the Village discounts.",
+  "authors": [
+    "PandaIsMyName1"
+  ],
+  "contributors": [
+    "JustHari01"
+  ],
+  "environment": "*",
+  "license": "MIT",
+  "icon": "icon.png",
+  "entrypoints": {
+    "main": [
+      "dev.justhari.discounts.Discounts"
+    ]
+  },
+  "mixins": [
+    "discounts.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21"
+  }
+}

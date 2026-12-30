@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.justhari.discounts.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "VillagerMixin",
+    "MobMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
